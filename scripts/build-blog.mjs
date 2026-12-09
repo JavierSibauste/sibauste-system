@@ -48,7 +48,7 @@ function page({title, description, path, content, article}) {
   const structured = article ? { '@context':'https://schema.org', '@type':'BlogPosting', headline:article.title, description:article.description, datePublished:article.date, author:{'@type':'Person',name:'Javier Sibauste',url:domain}, mainEntityOfPage:domain + path, ...(article.cover ? {image:domain + article.cover} : {}) } : {'@context':'https://schema.org','@type':'Blog',name:'Javier Sibauste’s blog',url:domain + '/blog/',author:{'@type':'Person',name:'Javier Sibauste'}};
   return `<!doctype html><html lang="en"><head>
 <!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TX96XRHR"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WN8PW5DN"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
